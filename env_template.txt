@@ -1,0 +1,16 @@
+# Make your .env from this file: in the Codespace terminal run   cp env_template.txt .env   then   code .env
+# No spaces around the equals signs, no quotation marks. Never commit .env: .gitignore keeps it off GitHub.
+
+# Glamping World, the course database (read-only class login). Type the class password from D2L after GW_PASSWORD=
+GW_USER=class_reader.pfxyfckytbnypdffdaon
+GW_PASSWORD=
+GW_HOST=aws-1-us-east-1.pooler.supabase.com
+GW_PORT=5432
+GW_DBNAME=postgres
+
+# Your own Supabase project. Fill these in at step 11, from its Connect panel under Session pooler.
+MY_USER=
+MY_PASSWORD=
+MY_HOST=
+MY_PORT=5432
+MY_DBNAME=postgres
