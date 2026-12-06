@@ -1,0 +1,35 @@
+=== Glamping World (course database) ===
+
+-- statement 1
+SELECT count(*) AS product_count FROM products;
+|   product_count |
+|-----------------|
+|              75 |
+(1 row)
+=== Glamping World (course database) ===
+
+-- statement 1
+SELECT count(*) AS supplier_count FROM suppliers;
+|   supplier_count |
+|------------------|
+|               12 |
+(1 row)
+Testing your own Supabase project ...
+  database : postgres
+  user     : postgres
+  server   : PostgreSQL 17.12
+  time     : 2026-12-06 03:52:43.575358+00:00
+  OK
+=== your own Supabase project ===
+
+-- statement 1
+CREATE SCHEMA u_Putnam_J;
+CREATE SCHEMA
+=== your own Supabase project ===
+
+-- statement 1
+SELECT schema_name FROM information_schema.schemata WHERE schema_name LIKE 'u_%';
+| schema_name   |
+|---------------|
+| u_putnam_j    |
+(1 row)
